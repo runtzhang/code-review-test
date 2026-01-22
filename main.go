@@ -5,8 +5,8 @@ import "fmt"
 // buggyFunction 是一个会触发 panic 的函数
 // Bug 1: 访问 nil map
 func buggyFunction() {
-	var m = make(map[string]int) // nil map，未初始化
-	m["key"] = 1                 // 这里会 panic: assignment to entry in nil map
+	var m map[string]int // nil map，未初始化
+	m["key"] = 1         // 这里会 panic: assignment to entry in nil map
 }
 
 // anotherBuggyFunction 访问切片越界
